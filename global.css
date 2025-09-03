@@ -1,0 +1,280 @@
+body {
+  font-family: Alegreya;
+  font-size: 25px;
+  box-sizing: border-box;
+}
+.home {
+  background-image: url("images/drew-coffman-1872\ \(1\).jpg");
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: overlay;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 110%;
+  width: 100%;
+}
+.bakery {
+  width: 150px;
+  margin-top: 50px;
+  margin-left: 200px;
+  float: left;
+}
+.links {
+  float: right;
+  margin: 30px 200px;
+}
+.links ul li {
+  display: inline;
+}
+.links ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 10px;
+}
+.clear {
+  clear: both;
+}
+.welcome {
+  text-align: center;
+  color: white;
+  margin: auto;
+  margin-top: 100px;
+  line-height: 1;
+}
+.welcome h1 {
+  font-size: 60px;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
+.btn {
+  width: 130px;
+  height: 60px;
+  margin: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  margin-top: 50px;
+}
+.fill {
+  background-color: #7e6a59;
+  color: white;
+  border: none;
+}
+.fill:hover {
+  background: #8c7755;
+}
+.outline {
+  color: white;
+  border: white 2px solid;
+  background: none;
+}
+.outline:hover {
+  background-color: white;
+  color: black;
+}
+.contain {
+  width: 100%;
+  margin: 40px auto;
+}
+.bake {
+  width: 40%;
+  margin: 0px 0px 50px 50px;
+  text-align: center;
+  float: left;
+}
+.whoWe {
+  width: 40%;
+  float: left;
+  padding: 0px 72px;
+  line-height: 1.2;
+}
+.bake img {
+  width: 100%;
+  margin: auto;
+}
+.icon img {
+  width: 45px;
+  vertical-align: middle;
+  border: 2px #e9e9e9 solid;
+  border-radius: 50%;
+  margin: 5px;
+}
+.list ul {
+  list-style: none;
+  margin-left: -40px;
+}
+.clear {
+  clear: both;
+}
+.location {
+  width:35%;
+  float: left;
+  margin: 70px;
+  line-height: 1.2;
+}
+.sec3 {
+  background-color: #f8f8f8;
+  width: 100%;
+  float: left;
+}
+.clear {
+  clear: both;
+}
+.kitchen {
+  width: 50%;
+  height: 600px;
+  text-align: center;
+  float: left;
+}
+.clear {
+  clear: both;
+}
+.kitchen img {
+  width: 80%;
+
+  margin: auto;
+  margin-top: 10%;
+}
+.container {
+  margin: auto;
+}
+.icon2 {
+  width: 40px;
+  margin: 10px 10px 10px 0px;
+  background-color: #8f7755;
+  border-radius: 50%;
+}
+.clear {
+  clear: both;
+}
+
+.ourBaking {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 80px 0;
+}
+.sec4 {
+  width: 90%;
+  margin: 0px 100px;
+}
+.sec5 {
+  margin: 40px 0px;
+  width: 100%;
+}
+.product {
+  width: 30%;
+  text-align: center;
+  display: inline-block;
+  padding: 10px;
+}
+.product img {
+  width: 100%;
+}
+.location{
+  display: inline-block;
+  vertical-align: text-top;
+}
+.map {
+  width: 40%;
+  float: left;
+  margin: 70px;
+}
+.map img{
+  width: 100%;
+  display: block;
+}
+.clear {
+  clear: both;
+}
+.footer {
+  background-color: #403d38;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+  float: left;
+}
+.clear {
+  clear: both;
+}
+.content {
+  width: 80%;
+  margin: 0px auto;
+}
+.footer h3 {
+  color: white;
+}
+.footer p {
+  color: rgb(224, 224, 224);
+}
+
+.footerC1 {
+  width: 22.5%;
+  float: left;
+  padding: 10px;
+}
+.clear {
+  clear: both;
+}
+
+.footerC2 {
+  color: rgb(224, 224, 224);
+  width: 23%;
+  float: left;
+  padding: 10px;
+}
+.clear {
+  clear: both;
+}
+.footerC2 ul {
+  list-style: none;
+  margin-left: 0px;
+}
+.footerC2 h3 {
+  margin: 40px;
+}
+.footerC3 {
+  background-image: url(images/contact-details-map.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(224, 224, 224);
+  width: 24%;
+  float: left;
+  padding: 10px;
+}
+.clear {
+  clear: both;
+}
+.footerC3 ul {
+  list-style: none;
+  margin-left: 0px;
+}
+.footerC3 h3 {
+  margin: 40px;
+}
+
+.arrow {
+  width: 25px;
+  vertical-align: middle;
+}
+.logofooter {
+  width: 100%;
+  height: 240px;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #353330;
+}
+.logofooter p {
+  color: #777777;
+}
+.footlogo {
+  width: 200px;
+}
+.social-logo img {
+  width: 40px;
+  background-color: #484540;
+  border-radius: 50%;
+}
